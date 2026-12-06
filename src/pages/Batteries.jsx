@@ -622,7 +622,7 @@ export default function Batteries() {
                     <MapPin className="w-4 h-4 text-blue-400 flex-shrink-0 mt-0.5" />
                     <div>
                       <span className="font-bold text-white block">Head Office:</span>
-                      <span>21, Subhash Chandra Bose Rd, Banashankari 2nd Stage, Bendre Nagar, Bengaluru, Karnataka 560070</span>
+                      <span>#40/1, Uttarahalli Main Rd, RR Layout, Padmanabhanagar, Bengaluru, Karnataka 560061</span>
                     </div>
                   </div>
                   <div className="flex items-start gap-3">
@@ -649,7 +649,7 @@ export default function Batteries() {
 
               {/* Map & Clickable Picture */}
               <a
-                href="https://maps.app.goo.gl/etcm3B5bA6CFLLs18"
+                href="https://maps.app.goo.gl/mDfVrhoEHzxa4e5Y8"
                 target="_blank"
                 rel="noopener noreferrer"
                 title="Click to open location in Google Maps"
@@ -657,7 +657,7 @@ export default function Batteries() {
               >
                 <iframe
                   title="Livkam Power Technologies Battery Hub"
-                  src="https://maps.google.com/maps?q=12.9134503,77.5613394&hl=en&z=17&output=embed"
+                  src="https://maps.google.com/maps?q=12.9118469,77.5572834&hl=en&z=17&output=embed"
                   width="100%"
                   height="100%"
                   style={{ border: 0 }}
@@ -673,7 +673,7 @@ export default function Batteries() {
               </a>
 
               <a
-                href="https://maps.app.goo.gl/etcm3B5bA6CFLLs18"
+                href="https://maps.app.goo.gl/mDfVrhoEHzxa4e5Y8"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex items-center justify-center gap-2 bg-slate-800 hover:bg-slate-700 text-white font-bold text-xs py-3 rounded-xl border border-slate-700 transition-colors"

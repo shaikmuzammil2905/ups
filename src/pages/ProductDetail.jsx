@@ -377,7 +377,7 @@ export default function ProductDetail() {
               <div className="bg-sky-50 border border-sky-200 rounded-xl p-4 text-sky-900 mt-4">
                 <h4 className="font-bold mb-1">Bangalore Physical Store Verification</h4>
                 <p className="text-xs">
-                  Inspect and collect this unit directly from our showroom at 21, Subhash Chandra Bose Rd, Banashankari 2nd Stage, Bengaluru 560070. Contact our team at +91 8884988990 for live demo scheduling.
+                  Inspect and collect this unit directly from our showroom at #40/1, Uttarahalli Main Rd, RR Layout, Padmanabhanagar, Bengaluru, Karnataka 560061. Contact our team at +91 8884988990 for live demo scheduling.
                 </p>
               </div>
             </div>

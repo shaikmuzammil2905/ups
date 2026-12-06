@@ -246,7 +246,7 @@ export default function ServiceDetail() {
                   <div>
                     <strong className="text-white block font-bold mb-0.5">Head Office :</strong>
                     <span className="text-slate-300 leading-relaxed">
-                      21, Subhash Chandra Bose Rd, Banashankari 2nd Stage, Bendre Nagar, Bengaluru, Karnataka 560070
+                      #40/1, Uttarahalli Main Rd, RR Layout, Padmanabhanagar, Bengaluru, Karnataka 560061
                     </span>
                   </div>
                 </div>
@@ -287,7 +287,7 @@ export default function ServiceDetail() {
 
               {/* Embedded Google Map & Clickable Picture */}
               <a
-                href="https://maps.app.goo.gl/etcm3B5bA6CFLLs18"
+                href="https://maps.app.goo.gl/mDfVrhoEHzxa4e5Y8"
                 target="_blank"
                 rel="noopener noreferrer"
                 title="Click to open location in Google Maps"
@@ -295,7 +295,7 @@ export default function ServiceDetail() {
               >
                 <iframe
                   title="Livkam Power Technologies Bengaluru Location Map"
-                  src="https://maps.google.com/maps?q=12.9134503,77.5613394&hl=en&z=17&output=embed"
+                  src="https://maps.google.com/maps?q=12.9118469,77.5572834&hl=en&z=17&output=embed"
                   width="100%"
                   height="100%"
                   style={{ border: 0 }}

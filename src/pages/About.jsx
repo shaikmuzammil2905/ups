@@ -65,7 +65,7 @@ export default function About() {
             <Building2 className="w-8 h-8 text-emerald-400" />
             <div>
               <h3 className="font-bold text-base">Bengaluru Flagship Showroom</h3>
-              <p className="text-xs text-slate-300">Banashankari 2nd Stage</p>
+              <p className="text-xs text-slate-300">Padmanabhanagar, Bengaluru</p>
             </div>
           </div>
           <p className="text-xs text-slate-300 leading-relaxed">
@@ -74,7 +74,7 @@ export default function About() {
           <div className="p-3 bg-white/10 rounded-xl text-xs space-y-1">
             <p className="font-bold text-emerald-300">Address:</p>
             <p className="text-slate-200 text-[11px]">
-              21, Subhash Chandra Bose Rd, Banashankari 2nd Stage, Bendre Nagar, Bengaluru, Karnataka 560070
+              #40/1, Uttarahalli Main Rd, RR Layout, Padmanabhanagar, Bengaluru, Karnataka 560061
             </p>
           </div>
         </div>

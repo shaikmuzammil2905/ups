@@ -152,7 +152,7 @@ export default function Contact() {
                 <div>
                   <span className="text-xs text-slate-400 block font-medium">Showroom Address</span>
                   <p className="font-medium text-slate-700 text-xs leading-relaxed mt-0.5">
-                    21, Subhash Chandra Bose Rd, Banashankari 2nd Stage, Bendre Nagar, Bengaluru, Karnataka 560070
+                    #40/1, Uttarahalli Main Rd, RR Layout, Padmanabhanagar, Bengaluru, Karnataka 560061
                   </p>
                 </div>
               </div>
@@ -277,10 +277,10 @@ export default function Contact() {
         <div className="flex items-center justify-between">
           <div className="flex items-center gap-2 font-bold text-[#0f2b48] text-sm">
             <MapPin className="w-4 h-4 text-red-500" />
-            <span>Store Location Map — Banashankari 2nd Stage, Bengaluru</span>
+            <span>Store Location Map — Padmanabhanagar, Bengaluru</span>
           </div>
           <a
-            href="https://maps.app.goo.gl/etcm3B5bA6CFLLs18"
+            href="https://maps.app.goo.gl/mDfVrhoEHzxa4e5Y8"
             target="_blank"
             rel="noreferrer"
             className="text-xs font-bold text-[#16a34a] hover:underline"
@@ -289,7 +289,7 @@ export default function Contact() {
           </a>
         </div>
         <a
-          href="https://maps.app.goo.gl/etcm3B5bA6CFLLs18"
+          href="https://maps.app.goo.gl/mDfVrhoEHzxa4e5Y8"
           target="_blank"
           rel="noreferrer"
           title="Click to open exact location in Google Maps"
@@ -297,7 +297,7 @@ export default function Contact() {
         >
           <iframe
             title="Livkam Bengaluru Location"
-            src="https://maps.google.com/maps?q=12.9134503,77.5613394&hl=en&z=17&output=embed"
+            src="https://maps.google.com/maps?q=12.9118469,77.5572834&hl=en&z=17&output=embed"
             className="w-full h-full border-0 pointer-events-none"
             loading="lazy"
           ></iframe>

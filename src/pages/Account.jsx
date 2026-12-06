@@ -347,7 +347,7 @@ export default function Account() {
               <h2 className="text-lg font-bold text-[#0f2b48]">Saved Delivery Address</h2>
               <div className="p-4 rounded-xl bg-slate-50 border border-slate-200 text-xs space-y-1">
                 <span className="font-bold text-slate-800 block">{user.name}</span>
-                <p className="text-slate-600">{user.address || "Banashankari 2nd Stage, Bengaluru, Karnataka 560070"}</p>
+                <p className="text-slate-600">{user.address || "#40/1, Uttarahalli Main Rd, RR Layout, Padmanabhanagar, Bengaluru, Karnataka 560061"}</p>
                 <p className="text-slate-500">Phone: {user.phone}</p>
               </div>
             </div>

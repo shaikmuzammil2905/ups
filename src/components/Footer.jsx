@@ -130,10 +130,9 @@ export default function Footer() {
               <div>
                 <h3 className="text-white font-bold text-xs uppercase tracking-wider mb-1">Head Office</h3>
                 <p className="text-xs text-slate-400 leading-relaxed">
-                  21, Subhash Chandra Bose Rd,<br/>
-                  Banashankari 2nd Stage,<br/>
-                  Bendre Nagar, Bengaluru,<br/>
-                  Karnataka 560070
+                  #40/1, Uttarahalli Main Rd,<br/>
+                  RR Layout, Padmanabhanagar,<br/>
+                  Bengaluru, Karnataka 560061
                 </p>
               </div>
               <div className="pt-2 border-t border-slate-800">

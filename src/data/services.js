@@ -358,7 +358,7 @@ export const services = [
     benefitsHeading: 'Benefits of Choosing Livkam Power Technologies for UPS Service in Bangalore',
     benefitsSubheading: 'Why Bengaluru residents and enterprises choose Livkam Power Technologies:',
     benefitsItems: [
-      'Local Bengaluru headquarters in Banashankari and Vidyaranyapura warehouse for immediate parts dispatch.',
+      'Local Bengaluru headquarters in Padmanabhanagar and Vidyaranyapura warehouse for immediate parts dispatch.',
       'Over 8+ years of dedicated excellence with 5,000+ satisfied clients across Karnataka.',
       'Honest, transparent pricing with no hidden charges and free initial load assessments.',
       'Certified, verified, and courteous power technicians equipped with mobile testing kits.',

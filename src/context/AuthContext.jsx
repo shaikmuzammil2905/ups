@@ -41,7 +41,7 @@ export function AuthProvider({ children }) {
           ],
           total: 42000,
           status: "Delivered",
-          shippingAddress: "21, Subhash Chandra Bose Rd, Banashankari 2nd Stage, Bengaluru, Karnataka 560070",
+          shippingAddress: "#40/1, Uttarahalli Main Rd, RR Layout, Padmanabhanagar, Bengaluru, Karnataka 560061",
           paymentMethod: "UPI / Net Banking"
         }
       ];
@@ -87,7 +87,7 @@ export function AuthProvider({ children }) {
       phone: "+91 9876543210",
       company: "Livkam Power Client",
       gstin: "29AAAAA0000A1Z5",
-      address: "Banashankari 2nd Stage, Bengaluru 560070"
+      address: "Padmanabhanagar, Bengaluru 560061"
     };
     setUser(newUser);
     return true;

@@ -1115,7 +1115,7 @@ export default function Home() {
             <div className="rounded-3xl overflow-hidden shadow-2xl border-4 border-white bg-slate-950 transition-transform duration-300 hover:scale-[1.01]">
               <img 
                 src={aboutShowcaseImg} 
-                alt="Livkam Power Technologies - Banashankari Bengaluru Storefront & Power Hub" 
+                alt="Livkam Power Technologies - Padmanabhanagar Bengaluru Storefront & Power Hub" 
                 className="w-full h-auto object-cover"
                 loading="lazy"
               />
@@ -1134,7 +1134,7 @@ export default function Home() {
             </div>
 
             <p className="text-sm sm:text-base text-slate-600 leading-relaxed font-medium">
-              Founded under the visionary leadership of <strong>Venu B N</strong>, Livkam Power Technologies stands as South India's premier multi-brand power backup destination. Operating both a prominent physical retail showroom and a wholesale logistics depot in Banashankari 2nd Stage, Bengaluru, we cater to over 10,000 satisfied residential, corporate, and industrial clients.
+              Founded under the visionary leadership of <strong>Venu B N</strong>, Livkam Power Technologies stands as South India's premier multi-brand power backup destination. Operating both a prominent physical retail showroom and a wholesale logistics depot in Padmanabhanagar, Bengaluru, we cater to over 10,000 satisfied residential, corporate, and industrial clients.
             </p>
 
             <p className="text-xs sm:text-sm text-slate-500 leading-relaxed font-medium">
@@ -1143,7 +1143,7 @@ export default function Home() {
 
             <div className="flex flex-wrap gap-2 text-xs font-semibold pt-1">
               <span className="bg-slate-100 text-slate-700 px-3 py-1 rounded-lg">Retail + Wholesale</span>
-              <span className="bg-slate-100 text-slate-700 px-3 py-1 rounded-lg">Banashankari 2nd Stage, Bengaluru</span>
+              <span className="bg-slate-100 text-slate-700 px-3 py-1 rounded-lg">Padmanabhanagar, Bengaluru</span>
               <span className="bg-emerald-50 text-[#16a34a] font-bold px-3 py-1 rounded-lg">GST: 29CYMPN3694M1ZC</span>
             </div>
 
@@ -1507,7 +1507,7 @@ export default function Home() {
                     <MapPin className="w-4 h-4 text-red-400 flex-shrink-0 mt-0.5" />
                     <div>
                       <strong className="text-white block">Corporate Office:</strong>
-                      <span>Banashankari 2nd Stage, Bengaluru, Karnataka - 560070</span>
+                      <span>#40/1, Uttarahalli Main Rd, RR Layout, Padmanabhanagar, Bengaluru, Karnataka 560061</span>
                     </div>
                   </div>
 
@@ -1548,7 +1548,7 @@ export default function Home() {
 
               {/* Google Map Embed & Clickable Location */}
               <a
-                href="https://maps.app.goo.gl/etcm3B5bA6CFLLs18"
+                href="https://maps.app.goo.gl/mDfVrhoEHzxa4e5Y8"
                 target="_blank"
                 rel="noopener noreferrer"
                 title="Click map picture to open Livkam Power Technologies location in Google Maps"
@@ -1556,7 +1556,7 @@ export default function Home() {
               >
                 <iframe
                   title="Livkam Power Technologies Bengaluru Location"
-                  src="https://maps.google.com/maps?q=12.9134503,77.5613394&hl=en&z=17&output=embed"
+                  src="https://maps.google.com/maps?q=12.9118469,77.5572834&hl=en&z=17&output=embed"
                   width="100%"
                   height="100%"
                   style={{ border: 0 }}

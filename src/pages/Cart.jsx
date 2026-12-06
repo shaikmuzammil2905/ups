@@ -54,7 +54,7 @@ export default function Cart() {
     address: user?.address || '',
     city: 'Bengaluru',
     state: 'Karnataka',
-    pincode: '560070',
+    pincode: '560061',
     gstin: user?.gstin || '',
     paymentMethod: 'UPI'
   });
